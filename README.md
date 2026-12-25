@@ -1,4 +1,4 @@
-Remake of an old Flash-made game "Big Time Butter Baron".
+[Remake of an old Flash-made game "Big Time Butter Baron".
 
 Made for Yandex.Games
 
@@ -12,3 +12,4 @@ Video: https://vkvideo.ru/video374926248_456239164?pl=374926248_13
 Game:
 
 https://yandex.ru/games/app/484606?lang=ru
+](https://github.com/MaratPetrov/Big-Time-Butter-Baron)

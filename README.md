@@ -2,7 +2,7 @@
 
 A 3D grid-based puzzle game built with **Unity** and **C#**, inspired by the classic Flash title *Big Time Butter Baron*. Developed, localized, and published as a commercial WebGL release on **Yandex Games**.
 
-📺 **[Watch Gameplay Video]([https://vkvideo.ru](https://vkvideo.ru/video374926248_456239164?pl=374926248_13))**
+📺 **[Watch Gameplay Video](https://vkvideo.ru/video374926248_456239164?pl=374926248_13)**
 
 ---
 
